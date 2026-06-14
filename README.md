@@ -15,3 +15,7 @@ Este repositório reúne scripts, anotações e projetos desenvolvidos com o aux
 ## Contato
 
 - GitHub: [diogonasc123-web](https://github.com/diogonasc123-web)
+
+## Licença
+
+Este projeto está sob a licença MIT.
